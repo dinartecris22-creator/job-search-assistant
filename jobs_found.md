@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-11-27 21:46 UTC
+Last search: 2026-11-28 20:42 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,37 +46,53 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 2 possible opportunities
+## Found 3 possible opportunities
 
-## 1. Tech Support Specialist I (Spanish Bilingual)
+## 1. AI Support Engineer - Toronto (Weekend Shift)
 
-**Company:** Palmetto Clean Technology
-
-**Location:** Philippines
-
-**Modality:** Remote
-
-**Published:** 2026-11-27T16:26:13+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/164574-tech-support-specialist-i-spanish-bilingual)
-
----
-
-## 2. Technical Support Specialist
-
-**Company:** Elation Health
+**Company:** OpenAI
 
 **Location:** Canada
 
 **Modality:** Remote
 
-**Published:** 2026-11-27T12:52:15+00:00
+**Published:** 2026-11-28T15:11:28+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/164557-technical-support-specialist-2)
+👉 [View job / Apply](https://jobicy.com/jobs/164710-ai-support-engineer-toronto-weekend-shift)
+
+---
+
+## 2. Field Support Technician
+
+**Company:** Inspiren
+
+**Location:** USA
+
+**Modality:** Remote
+
+**Published:** 2026-11-28T15:11:03+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/164705-field-support-technician)
+
+---
+
+## 3. Dedicated Support Engineer - Toronto
+
+**Company:** OpenAI
+
+**Location:** Canada
+
+**Modality:** Remote
+
+**Published:** 2026-11-28T15:10:57+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/164702-dedicated-support-engineer-toronto)
 
 ---
 
