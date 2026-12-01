@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-11-29 21:06 UTC
+Last search: 2026-12-01 03:28 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,4 +46,37 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-No matching automatic jobs found today.
+## Found 2 possible opportunities
+
+## 1. Anaplan Support Analyst
+
+**Company:** Monzo
+
+**Location:** UK
+
+**Modality:** Remote
+
+**Published:** 2026-11-30T17:14:53+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/165081-anaplan-support-analyst-2)
+
+---
+
+## 2. Technical Support Engineer
+
+**Company:** Cribl
+
+**Location:** UK
+
+**Modality:** Remote
+
+**Published:** 2026-11-30T11:01:05+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/164942-technical-support-engineer-9)
+
+---
+
