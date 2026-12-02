@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-01 03:28 UTC
+Last search: 2026-12-02 11:31 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,35 +48,35 @@ Sources: Jobicy + Remotive
 
 ## Found 2 possible opportunities
 
-## 1. Anaplan Support Analyst
+## 1. Product Support Engineer - APAC
 
-**Company:** Monzo
+**Company:** Ashby
 
-**Location:** UK
+**Location:** Australia,  Japan,  New Zealand,  Singapore,  South Korea
 
 **Modality:** Remote
 
-**Published:** 2026-11-30T17:14:53+00:00
+**Published:** 2026-12-02T05:17:22+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/165081-anaplan-support-analyst-2)
+👉 [View job / Apply](https://jobicy.com/jobs/165374-product-support-engineer-apac-2)
 
 ---
 
 ## 2. Technical Support Engineer
 
-**Company:** Cribl
+**Company:** Plaid
 
 **Location:** UK
 
 **Modality:** Remote
 
-**Published:** 2026-11-30T11:01:05+00:00
+**Published:** 2026-12-02T04:59:41+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/164942-technical-support-engineer-9)
+👉 [View job / Apply](https://jobicy.com/jobs/165358-technical-support-engineer-10)
 
 ---
 
