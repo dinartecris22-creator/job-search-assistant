@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-02 11:31 UTC
+Last search: 2026-12-03 15:32 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,37 +46,21 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 2 possible opportunities
+## Found 1 possible opportunities
 
-## 1. Product Support Engineer - APAC
+## 1. Technical Support Engineer - night shifts
 
-**Company:** Ashby
+**Company:** Playson
 
-**Location:** Australia,  Japan,  New Zealand,  Singapore,  South Korea
-
-**Modality:** Remote
-
-**Published:** 2026-12-02T05:17:22+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/165374-product-support-engineer-apac-2)
-
----
-
-## 2. Technical Support Engineer
-
-**Company:** Plaid
-
-**Location:** UK
+**Location:** Europe
 
 **Modality:** Remote
 
-**Published:** 2026-12-02T04:59:41+00:00
+**Published:** 2026-12-03T03:50:21+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/165358-technical-support-engineer-10)
+👉 [View job / Apply](https://jobicy.com/jobs/158523-technical-support-engineer-night-shifts)
 
 ---
 
