@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-03 15:32 UTC
+Last search: 2026-12-04 21:19 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,21 +46,37 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 1 possible opportunities
+## Found 2 possible opportunities
 
-## 1. Technical Support Engineer - night shifts
+## 1. Patient A.R. Support Specialist
 
-**Company:** Playson
+**Company:** Distro
 
-**Location:** Europe
+**Location:** Philippines
 
 **Modality:** Remote
 
-**Published:** 2026-12-03T03:50:21+00:00
+**Published:** 2026-12-04T09:22:37+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/158523-technical-support-engineer-night-shifts)
+👉 [View job / Apply](https://jobicy.com/jobs/167403-patient-a-r-support-specialist)
+
+---
+
+## 2. Technical Support Engineer 2
+
+**Company:** Twilio
+
+**Location:** Ireland
+
+**Modality:** Remote
+
+**Published:** 2026-12-04T09:22:09+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/167398-technical-support-engineer-2-3)
 
 ---
 
