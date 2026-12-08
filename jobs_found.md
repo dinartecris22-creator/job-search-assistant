@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-06 21:03 UTC
+Last search: 2026-12-08 02:44 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,41 +46,9 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 3 possible opportunities
+## Found 2 possible opportunities
 
-## 1. Technical Support Engineer (L1/Frontline Support), APAC
-
-**Company:** Databento
-
-**Location:** China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea
-
-**Modality:** Remote
-
-**Published:** 2026-12-06T15:02:02+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac)
-
----
-
-## 2. Customer Support Engineer, Tier 1 (Windows) - Brazil
-
-**Company:** JumpCloud
-
-**Location:** Brazil
-
-**Modality:** Remote
-
-**Published:** 2026-12-06T08:35:02+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil)
-
----
-
-## 3. Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico
+## 1. Customer Support Engineer, Tier 2 - Mexico
 
 **Company:** JumpCloud
 
@@ -88,11 +56,27 @@ Sources: Jobicy + Remotive
 
 **Modality:** Remote
 
-**Published:** 2026-12-06T08:34:38+00:00
+**Published:** 2026-12-07T10:23:13+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico)
+👉 [View job / Apply](https://jobicy.com/jobs/167857-customer-support-engineer-tier-2-mexico)
+
+---
+
+## 2. Customer Support Engineer, Tier 1 Windows - Mexico
+
+**Company:** JumpCloud
+
+**Location:** Mexico
+
+**Modality:** Remote
+
+**Published:** 2026-12-07T10:22:59+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/167851-customer-support-engineer-tier-1-windows-mexico)
 
 ---
 
