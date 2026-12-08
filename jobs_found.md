@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-08 02:44 UTC
+Last search: 2026-12-08 23:53 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,37 +46,4 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 2 possible opportunities
-
-## 1. Customer Support Engineer, Tier 2 - Mexico
-
-**Company:** JumpCloud
-
-**Location:** Mexico
-
-**Modality:** Remote
-
-**Published:** 2026-12-07T10:23:13+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/167857-customer-support-engineer-tier-2-mexico)
-
----
-
-## 2. Customer Support Engineer, Tier 1 Windows - Mexico
-
-**Company:** JumpCloud
-
-**Location:** Mexico
-
-**Modality:** Remote
-
-**Published:** 2026-12-07T10:22:59+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/167851-customer-support-engineer-tier-1-windows-mexico)
-
----
-
+No matching automatic jobs found today.
