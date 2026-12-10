@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-08 23:53 UTC
+Last search: 2026-12-10 03:52 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,4 +46,21 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-No matching automatic jobs found today.
+## Found 1 possible opportunities
+
+## 1. IT Support Specialist
+
+**Company:** Carrot
+
+**Location:** USA
+
+**Modality:** Remote
+
+**Published:** 2026-12-09T12:51:07+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/168228-it-support-specialist-4)
+
+---
+
