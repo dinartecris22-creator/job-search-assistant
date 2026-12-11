@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-10 03:52 UTC
+Last search: 2026-12-11 06:20 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,19 +48,19 @@ Sources: Jobicy + Remotive
 
 ## Found 1 possible opportunities
 
-## 1. IT Support Specialist
+## 1. Tech Support Specialist
 
-**Company:** Carrot
+**Company:** Palmetto Clean Technology
 
-**Location:** USA
+**Location:** Philippines
 
 **Modality:** Remote
 
-**Published:** 2026-12-09T12:51:07+00:00
+**Published:** 2026-12-10T12:49:15+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/168228-it-support-specialist-4)
+👉 [View job / Apply](https://jobicy.com/jobs/168369-tech-support-specialist)
 
 ---
 
