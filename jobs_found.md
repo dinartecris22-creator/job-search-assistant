@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-11 06:20 UTC
+Last search: 2026-12-12 06:18 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,19 +48,19 @@ Sources: Jobicy + Remotive
 
 ## Found 1 possible opportunities
 
-## 1. Tech Support Specialist
+## 1. Technical Support Engineer
 
-**Company:** Palmetto Clean Technology
+**Company:** NETGEAR
 
-**Location:** Philippines
+**Location:** Canada
 
 **Modality:** Remote
 
-**Published:** 2026-12-10T12:49:15+00:00
+**Published:** 2026-12-11T13:21:13+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/168369-tech-support-specialist)
+👉 [View job / Apply](https://jobicy.com/jobs/168516-technical-support-engineer-12)
 
 ---
 
