@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-12 06:18 UTC
+Last search: 2026-12-13 04:59 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,19 +48,19 @@ Sources: Jobicy + Remotive
 
 ## Found 1 possible opportunities
 
-## 1. Technical Support Engineer
+## 1. Customer Support Engineer
 
-**Company:** NETGEAR
+**Company:** Bugcrowd
 
-**Location:** Canada
+**Location:** USA
 
 **Modality:** Remote
 
-**Published:** 2026-12-11T13:21:13+00:00
+**Published:** 2026-12-12T05:34:28+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/168516-technical-support-engineer-12)
+👉 [View job / Apply](https://jobicy.com/jobs/168561-customer-support-engineer-5)
 
 ---
 
