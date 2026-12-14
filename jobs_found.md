@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-13 04:59 UTC
+Last search: 2026-12-14 04:05 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,21 +46,37 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 1 possible opportunities
+## Found 2 possible opportunities
 
-## 1. Customer Support Engineer
+## 1. Technical Support engineer 2
 
-**Company:** Bugcrowd
+**Company:** Twilio
 
-**Location:** USA
+**Location:** Japan
 
 **Modality:** Remote
 
-**Published:** 2026-12-12T05:34:28+00:00
+**Published:** 2026-12-13T12:10:18+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/168561-customer-support-engineer-5)
+👉 [View job / Apply](https://jobicy.com/jobs/168831-technical-support-engineer-2-4)
+
+---
+
+## 2. Dutch speaking Support Specialist
+
+**Company:** Lightspeed Commerce
+
+**Location:** Belgium,  Germany,  Netherlands,  UK
+
+**Modality:** Remote
+
+**Published:** 2026-12-13T10:37:10+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/168717-dutch-speaking-support-specialist-3)
 
 ---
 
