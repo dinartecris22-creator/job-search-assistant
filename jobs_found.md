@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-15 10:30 UTC
+Last search: 2026-12-16 06:17 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,21 +46,4 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 1 possible opportunities
-
-## 1. Support Engineer
-
-**Company:** Spreedly
-
-**Location:** USA
-
-**Modality:** Remote
-
-**Published:** 2026-12-15T03:22:59+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/155268-support-engineer-2)
-
----
-
+No matching automatic jobs found today.
