@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-16 21:29 UTC
+Last search: 2026-12-17 18:10 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,21 +46,4 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 1 possible opportunities
-
-## 1. Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo
-
-**Company:** Tenable
-
-**Location:** Brazil
-
-**Modality:** Remote
-
-**Published:** 2026-12-16T10:46:15+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/169466-technical-support-engineer-bilingual-english-portuguese-brasil-sao-paulo)
-
----
-
+No matching automatic jobs found today.
