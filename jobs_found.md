@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-18 17:57 UTC
+Last search: 2026-12-19 17:26 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,19 +48,19 @@ Sources: Jobicy + Remotive
 
 ## Found 1 possible opportunities
 
-## 1. Customer Support Specialist
+## 1. Technical Support Engineer (L1/Frontline Support), Europe
 
-**Company:** Cordance
+**Company:** Databento
 
-**Location:** USA
+**Location:** EMEA
 
 **Modality:** Remote
 
-**Published:** 2026-12-18T13:13:20+00:00
+**Published:** 2026-12-19T12:17:31+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/169891-customer-support-specialist-9)
+👉 [View job / Apply](https://jobicy.com/jobs/170001-technical-support-engineer-l1-frontline-support-europe)
 
 ---
 
