@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-19 17:26 UTC
+Last search: 2026-12-20 17:35 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,21 +46,53 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 1 possible opportunities
+## Found 3 possible opportunities
 
-## 1. Technical Support Engineer (L1/Frontline Support), Europe
+## 1. Product Support Engineer - UK Remote
 
-**Company:** Databento
+**Company:** Formlabs
 
-**Location:** EMEA
+**Location:** Ireland,  UK
 
 **Modality:** Remote
 
-**Published:** 2026-12-19T12:17:31+00:00
+**Published:** 2026-12-20T09:17:30+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/170001-technical-support-engineer-l1-frontline-support-europe)
+👉 [View job / Apply](https://jobicy.com/jobs/170152-product-support-engineer-uk-remote)
+
+---
+
+## 2. Advanced Support Specialist RMS
+
+**Company:** Cloudbeds
+
+**Location:** LATAM
+
+**Modality:** Remote
+
+**Published:** 2026-12-20T09:17:21+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/170148-advanced-support-specialist-rms)
+
+---
+
+## 3. Advanced Support Specialist - Integrations
+
+**Company:** Cloudbeds
+
+**Location:** Czechia,  Greece,  Ireland,  Poland,  Portugal,  Romania,  UK
+
+**Modality:** Remote
+
+**Published:** 2026-12-20T09:13:40+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/170122-advanced-support-specialist-integrations)
 
 ---
 
