@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-23 19:25 UTC
+Last search: 2026-12-24 19:21 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,4 +46,21 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-No matching automatic jobs found today.
+## Found 1 possible opportunities
+
+## 1. Technical Support Representative Night shift
+
+**Company:** CGS Nexus
+
+**Location:** USA
+
+**Modality:** Remote
+
+**Published:** 2026-12-24T11:10:58+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/171146-technical-support-representative-night-shift-2)
+
+---
+
