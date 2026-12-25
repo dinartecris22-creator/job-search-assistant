@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-24 19:21 UTC
+Last search: 2026-12-25 19:09 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,19 +48,19 @@ Sources: Jobicy + Remotive
 
 ## Found 1 possible opportunities
 
-## 1. Technical Support Representative Night shift
+## 1. Technical Support Engineer II – Channel Data Management (CDM)
 
-**Company:** CGS Nexus
+**Company:** Vendavo
 
 **Location:** USA
 
 **Modality:** Remote
 
-**Published:** 2026-12-24T11:10:58+00:00
+**Published:** 2026-12-25T12:15:43+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/171146-technical-support-representative-night-shift-2)
+👉 [View job / Apply](https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm)
 
 ---
 
