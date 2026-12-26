@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-25 19:09 UTC
+Last search: 2026-12-26 17:54 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,19 +48,19 @@ Sources: Jobicy + Remotive
 
 ## Found 1 possible opportunities
 
-## 1. Technical Support Engineer II – Channel Data Management (CDM)
+## 1. Technical Support Engineer, APAC
 
-**Company:** Vendavo
+**Company:** Jamf
 
-**Location:** USA
+**Location:** Australia
 
 **Modality:** Remote
 
-**Published:** 2026-12-25T12:15:43+00:00
+**Published:** 2026-12-26T14:46:11+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm)
+👉 [View job / Apply](https://jobicy.com/jobs/171862-technical-support-engineer-apac-3)
 
 ---
 
