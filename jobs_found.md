@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-26 17:54 UTC
+Last search: 2026-12-27 18:19 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,21 +46,4 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 1 possible opportunities
-
-## 1. Technical Support Engineer, APAC
-
-**Company:** Jamf
-
-**Location:** Australia
-
-**Modality:** Remote
-
-**Published:** 2026-12-26T14:46:11+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/171862-technical-support-engineer-apac-3)
-
----
-
+No matching automatic jobs found today.
