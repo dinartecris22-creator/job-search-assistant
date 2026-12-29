@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-28 23:09 UTC
+Last search: 2026-12-29 20:35 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,4 +46,21 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-No matching automatic jobs found today.
+## Found 1 possible opportunities
+
+## 1. Field Support Technician
+
+**Company:** Inspiren
+
+**Location:** USA
+
+**Modality:** Remote
+
+**Published:** 2026-12-29T14:41:11+00:00
+
+**Source:** Jobicy
+
+👉 [View job / Apply](https://jobicy.com/jobs/173149-field-support-technician-2)
+
+---
+
