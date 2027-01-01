@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2026-12-31 20:22 UTC
+Last search: 2027-01-01 20:38 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -46,53 +46,21 @@ Searches for onsite, hybrid and remote opportunities in Costa Rica.
 
 Sources: Jobicy + Remotive
 
-## Found 3 possible opportunities
+## Found 1 possible opportunities
 
-## 1. Support Specialist
+## 1. Member Support Specialist
 
-**Company:** Plaid
-
-**Location:** USA
-
-**Modality:** Remote
-
-**Published:** 2026-12-31T16:05:57+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/173895-support-specialist-2)
-
----
-
-## 2. Client Support Specialist
-
-**Company:** Lyra Health
+**Company:** Fruitful Ventures
 
 **Location:** USA
 
 **Modality:** Remote
 
-**Published:** 2026-12-31T07:55:14+00:00
+**Published:** 2027-01-01T10:21:58+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/173782-client-support-specialist)
-
----
-
-## 3. Web Integrations Support Engineer
-
-**Company:** Smartling
-
-**Location:** USA
-
-**Modality:** Remote
-
-**Published:** 2026-12-31T07:51:36+00:00
-
-**Source:** Jobicy
-
-👉 [View job / Apply](https://jobicy.com/jobs/173774-web-integrations-support-engineer-2)
+👉 [View job / Apply](https://jobicy.com/jobs/174195-member-support-specialist-2)
 
 ---
 
