@@ -1,6 +1,6 @@
 # 🔎 IT Jobs Found
 
-Last search: 2027-01-01 20:38 UTC
+Last search: 2027-01-02 18:49 UTC
 
 Searching IT Support, Help Desk, Desktop Support, Networking and CCNA opportunities.
 
@@ -48,19 +48,19 @@ Sources: Jobicy + Remotive
 
 ## Found 1 possible opportunities
 
-## 1. Member Support Specialist
+## 1. Technical Support Engineer
 
-**Company:** Fruitful Ventures
+**Company:** Plaid
 
 **Location:** USA
 
 **Modality:** Remote
 
-**Published:** 2027-01-01T10:21:58+00:00
+**Published:** 2027-01-02T12:56:56+00:00
 
 **Source:** Jobicy
 
-👉 [View job / Apply](https://jobicy.com/jobs/174195-member-support-specialist-2)
+👉 [View job / Apply](https://jobicy.com/jobs/174665-technical-support-engineer)
 
 ---
 
